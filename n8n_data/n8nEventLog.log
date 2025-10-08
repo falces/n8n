@@ -1,0 +1,2 @@
+{"__type":"$$EventMessageAudit","id":"737704c3-17f3-41ee-b894-9819a97201f5","ts":"2025-10-08T07:20:11.756+00:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"7e3ea2b5-e089-40b1-9745-e4e613b2a780","_email":"falces@gmail.com","_firstName":"Javi","_lastName":"Rodríguez","globalRole":"global:owner","authenticationMethod":"email"}}
+{"__type":"$$EventMessageConfirm","confirm":"737704c3-17f3-41ee-b894-9819a97201f5","ts":"2025-10-08T07:20:11.756+00:00","source":{"id":"0","name":"eventBus"}}
